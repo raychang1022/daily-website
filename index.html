@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>the daily list</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="box">
+      <div class="inner-box">
+        <h2 class="about-me">raychang的網頁測試</h2>
+        <h3 class="name">
+          左列為事務代辦紀錄工具，以下為操作說明<br/>
+          一.將所需記錄織物輸入空格中<br/>
+          二.點選按鈕便能輸入並保存進去<br/>
+          三.文字左側框為確認是否完成,如若完成便打勾,將會有一條線將其劃掉<br/>
+          四.文字右側點擊能將其內容取消<br/>
+          注意事項:因此保留數據方式為local storage故改變網站或電腦其存內容將消失<br/>
+        </h3>
+      </div>
+    </div>
+    <div class="container">
+      <div class="inner-wrapper">
+        <h2 class="todo-list-title">事務代辦事項</h2>
+        <form class="input-wrapper" id="input-wrapper">
+          <input type="text" id="input" />
+          <button id="add-button">Add</button>
+        </form>
+        <ul class="list" id="list"></ul>
+      </div>
+    </div>
+  </body>
+</html>
